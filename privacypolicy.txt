@@ -1,0 +1,39 @@
+Privacy Policy for CounterBook
+
+Last updated: 6/11/2026
+
+CounterBook is a Discord and Telegram bot used to post betting picks from a private Discord channel to a public Discord channel and a Telegram group.
+
+Information We Collect
+
+CounterBook may process Discord user IDs, Discord server IDs, channel IDs, text submitted through bot commands such as /pick, Telegram group IDs, and basic message content needed to deliver picks to Discord and Telegram.
+
+How We Use Information
+
+CounterBook uses this information to receive picks from authorized Discord channels, post picks to the configured Discord channel, post picks to the configured Telegram group, prevent unauthorized use of bot commands, and troubleshoot errors.
+
+Information Sharing
+
+We do not sell, rent, or trade user information.
+
+Pick messages submitted through CounterBook may be shared to the Discord channel and Telegram group configured by the server owner.
+
+Data Storage
+
+CounterBook is designed to operate without storing long-term user data. Some hosting providers, Discord, or Telegram may temporarily log activity as part of normal service operation.
+
+Third-Party Services
+
+CounterBook uses Discord and Telegram services. Use of those platforms is also subject to their own privacy policies and terms.
+
+Data Removal
+
+To request removal of a pick or message, contact the bot operator on Discord: crossman69.
+
+Changes to This Policy
+
+This Privacy Policy may be updated from time to time. Changes will be posted on this page.
+
+Contact
+
+For questions about this Privacy Policy, contact crossman69 on Discord.
